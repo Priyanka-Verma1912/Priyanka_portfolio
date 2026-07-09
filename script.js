@@ -64,7 +64,7 @@ logoLink.addEventListener('click',()=> {
 
         setTimeout(() =>{
                 sections[0].classList.add('active');
-        },1100);
+        },1100)    ;
     }
 });
 
